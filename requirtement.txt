@@ -1,0 +1,7 @@
+streamlit == 1.62.0
+langchain == 1.5.2
+langchain_ollama == 1.2.0
+langchain_core == 1.8.5
+langchain_community == 0.4.2
+langchain_classic == 1.1.0
+sqlalchemy == 2.1.1
